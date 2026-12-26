@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #100b20;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #171126;
+    border-bottom: 1px solid #302344;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #b58aff;
+}
+
+.official {
+    color: #c7a5ff;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.tag {
+    color: #c29aff;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 8vw, 75px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #a875ff;
+}
+
+.hero p {
+    color: #bdb3ce;
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    background: #8050db;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 12px;
+    margin: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #9b6cff;
+    transform: translateY(-3px);
+}
+
+.secondary {
+    background: #292039;
+    border: 1px solid #7655a8;
+}
+
+.features, .download {
+    text-align: center;
+    padding: 70px 8%;
+}
+
+.features h2, .download h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.feature {
+    background: #1d1630;
+    border: 1px solid #39294f;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 550px;
+}
+
+.feature h3 {
+    color: #bd96ff;
+    margin-bottom: 8px;
+}
+
+.feature p, .download p {
+    color: #bdb3ce;
+}
+
+.note {
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+footer {
+    background: #171126;
+    border-top: 1px solid #302344;
+    text-align: center;
+    padding: 25px;
+    color: #bdb3ce;
+    font-size: 13px;
+}
